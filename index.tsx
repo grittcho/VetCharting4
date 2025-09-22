@@ -8,7 +8,7 @@ import { GoogleGenAI } from "@google/genai";
 // ❗️ 重要：請將下方的 "YOUR_API_KEY_HERE" 替換成您自己的 Google AI API 金鑰。
 // ❗️ IMPORTANT: To enable translations, replace "YOUR_API_KEY_HERE" below
 // with your actual Google AI API Key.
-const API_KEY = "YOUR_API_KEY_HERE";
+const API_KEY = "AIzaSyCxEsxcBQS7ivwM7838KZXm-5PpG7PifvQ";
 // ============================================================================
 // END: API Key Configuration
 // ============================================================================
